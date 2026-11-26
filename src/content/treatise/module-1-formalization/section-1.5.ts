@@ -80,6 +80,11 @@ export const section1_5: Section = {
         '**Epistemic note**: the Planck scale itself is IMPORTED - it is the combination of h-bar, $G$, and $c$, handed to us by physics. What we DERIVE is only that *some* universal floor must exist; the particular value is borrowed, not earned. At that scale quantum mechanics and general relativity stop cooperating and start conspiring, and between them they shut the door on any finer distinction.',
     },
     {
+      type: 'paragraph',
+      content:
+        '**A structural neighbour**: a 2026 preprint (Chandrasekaran, arXiv:2611.34924, unrefereed) reaches finite state-count for a bounded gravitational region by the same counting inequality, with a different source of finiteness. We claim kinship of form only, not convergence; see the open note at docs/derivations/OPEN-counting-inequality-and-the-causal-diamond.md.',
+    },
+    {
       type: 'heading',
       level: 2,
       content: 'The Full Resolution Function',
