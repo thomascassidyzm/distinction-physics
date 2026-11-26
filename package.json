@@ -16,7 +16,8 @@
     "@astrojs/vercel": "^9.0.2",
     "astro": "^5.16.6",
     "d3": "^7.9.0",
-    "katex": "^0.16.27"
+    "katex": "^0.16.27",
+    "marked": "^15.0.12"
   },
   "devDependencies": {
     "vitest": "^4.1.11"

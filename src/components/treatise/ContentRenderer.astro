@@ -68,6 +68,10 @@ function processInlineContent(text: string): string {
     // After bold, any remaining single * is italic
     processed = processed.replace(/(?<!\*)\*(?!\*)([^*]+?)\*(?!\*)/g, '<em>$1</em>');
 
+    // Process internal links: [text](/path) -> anchor. Site-relative only.
+    // Must come before the bracket rules below.
+    processed = processed.replace(/\[([^\]]+)\]\((\/[^)\s]*)\)/g, '<a href="$2" class="internal-link">$1</a>');
+
     // Process epistemic tags: [IMPORTS ...], [DERIVED], [INTERPRETED], [CONJECTURED], etc.
     // Must come before citations and glossary so epistemic tags aren't styled as glossary terms
     processed = processed.replace(/\[([A-Z]{2,}[^\]]*)\]/g, (_, tag) => {

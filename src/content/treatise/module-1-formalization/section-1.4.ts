@@ -15,7 +15,7 @@ export const section1_4: Section = {
     {
       type: 'paragraph',
       content:
-        'This is the result the module was built to reach. It connects the two axioms to the quantized look of observable physics - and it is one of the few things here we genuinely prove. Because it is the flagship, we hold it to the flagship standard: every assumption on the table, every step justified, and a fence around what the theorem does *not* say. (The fully explicit assumption ledger, gap list, and adversary check live in `docs/derivations/effective-discreteness.md`; this section is the reader-facing form of the same chain.)',
+        'This is the result the module was built to reach. It connects the two axioms to the quantized look of observable physics - and it is one of the few things here we genuinely prove. Because it is the flagship, we hold it to the flagship standard: every assumption on the table, every step justified, and a fence around what the theorem does *not* say. (The fully explicit assumption ledger, gap list, and adversary check are published as [the canonical derivation](/derivations/effective-discreteness); this section is the reader-facing form of the same chain.)',
     },
     {
       type: 'paragraph',
@@ -115,6 +115,6 @@ export const section1_4: Section = {
     'The theorem is conditional on a stated ledger: Landauer floor + third law [IMPORTED]; access-as-readable-record, registration faithfulness, finite per-epoch budget, $T > 0$ [INTERPRETED]',
     'The fence: a bound on access, not ontology — no fixed lattice, no claim that reality is discrete, no derivation of quantum discreteness',
     '[IMPORTED] Spatial resolution $\\delta_x \\sim \\hbar c/E$ comes from de Broglie + kinematics, not from the axioms (relabeled from DERIVED); the axioms make it look inevitable rather than coincidental',
-    'Full assumption ledger, gap list, and adversary check: docs/derivations/effective-discreteness.md',
+    'Full assumption ledger, gap list, and adversary check: the canonical derivation, at /derivations/effective-discreteness',
   ],
 };

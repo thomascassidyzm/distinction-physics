@@ -1,0 +1,47 @@
+---
+/**
+ * Derivations index: the reference chains behind the treatise, and open notes.
+ */
+import SiteHeader from '../../components/SiteHeader.astro';
+import { DERIVATIONS, renderDerivation, urlSlug } from '../../lib/derivations';
+import './_styles.css';
+
+export const prerender = true;
+
+const items = DERIVATIONS.map((entry) => ({ entry, title: renderDerivation(entry).title }));
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derivations | Distinction as Primitive</title>
+  <meta name="description" content="The reference derivations behind the treatise, with every assumption labelled, and the open notes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <SiteHeader currentPage="treatise" />
+  <main class="derivations">
+    <div class="index">
+      <a href="/treatise" class="back">← Treatise</a>
+      <h1>Derivations</h1>
+      <p class="lede">
+        The reference versions of the chains the treatise relies on: every assumption listed and labelled,
+        every step justified, and a fence around what is not claimed. Open notes are work in progress and
+        change no label in the treatise.
+      </p>
+      {items.map(({ entry, title }) => (
+        <a class="card" href={`/derivations/${urlSlug(entry)}`}>
+          <span class:list={['kind', entry.kind]}>{entry.kind === 'open' ? 'Open note' : 'Canonical derivation'}</span>
+          <h2>{title}</h2>
+          <p>{entry.summary}</p>
+          <p class="behind">Stands behind treatise {entry.treatise}</p>
+        </a>
+      ))}
+    </div>
+  </main>
+</body>
+</html>

@@ -82,7 +82,7 @@ export const section1_5: Section = {
     {
       type: 'paragraph',
       content:
-        '**A structural neighbour**: a 2026 preprint (Chandrasekaran, arXiv:2611.34924, unrefereed) reaches finite state-count for a bounded gravitational region by the same counting inequality, with a different source of finiteness. We claim kinship of form only, not convergence; see the open note at docs/derivations/OPEN-counting-inequality-and-the-causal-diamond.md.',
+        '**A structural neighbour**: a 2026 preprint (Chandrasekaran, arXiv:2611.34924, unrefereed) reaches finite state-count for a bounded gravitational region by the same counting inequality, with a different source of finiteness. We claim kinship of form only, not convergence; see [the open note](/derivations/counting-inequality-and-the-causal-diamond).',
     },
     {
       type: 'heading',

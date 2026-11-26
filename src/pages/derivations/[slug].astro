@@ -1,0 +1,44 @@
+---
+/**
+ * A single derivation or open note, rendered from docs/derivations.
+ */
+import SiteHeader from '../../components/SiteHeader.astro';
+import { DERIVATIONS, renderDerivation, urlSlug } from '../../lib/derivations';
+import './_styles.css';
+
+export const prerender = true;
+
+export function getStaticPaths() {
+  return DERIVATIONS.map((entry) => ({ params: { slug: urlSlug(entry) }, props: { slug: entry.slug } }));
+}
+
+const entry = DERIVATIONS.find((d) => d.slug === Astro.props.slug)!;
+const { title, html } = renderDerivation(entry);
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title} | Distinction as Primitive</title>
+  <meta name="description" content={entry.summary}>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Sora:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+</head>
+<body>
+  <SiteHeader currentPage="treatise" />
+  <main class="derivations">
+    <article>
+      <a href="/derivations" class="back">← All derivations</a>
+      <div style="margin-top: 1.5rem;">
+        <span class:list={['kind', entry.kind]}>{entry.kind === 'open' ? 'Open note' : 'Canonical derivation'}</span>
+      </div>
+      <h1>{title}</h1>
+      <div class="prose" set:html={html} />
+    </article>
+  </main>
+</body>
+</html>
