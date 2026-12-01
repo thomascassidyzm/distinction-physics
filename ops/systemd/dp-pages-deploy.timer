@@ -1,0 +1,10 @@
+[Unit]
+Description=dp.tomcassidy.co Pages deploy tick every 2 min (a git fetch; builds only when main moved)
+
+[Timer]
+OnCalendar=*:0/2
+Persistent=true
+Unit=dp-pages-deploy.service
+
+[Install]
+WantedBy=timers.target

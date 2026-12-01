@@ -1,0 +1,15 @@
+# dp.tomcassidy.co: every push to main is built on watson-1 and uploaded to Cloudflare Pages.
+# Install: cp ops/systemd/dp-pages-deploy.{service,timer} ~/.config/systemd/user/ && \
+#   systemctl --user daemon-reload && systemctl --user enable --now dp-pages-deploy.timer
+[Unit]
+Description=dp.tomcassidy.co: build origin/main on watson-1 and upload to Cloudflare Pages when it moves
+
+[Service]
+Type=oneshot
+Nice=19
+IOSchedulingClass=idle
+CPUWeight=10
+MemoryMax=3G
+TimeoutStartSec=20min
+ExecStartPre=/bin/sh -c '[ -d %h/.cs-builds/dp-pages/.git ] || git clone -q --branch main https://github.com/thomascassidyzm/distinction-physics.git %h/.cs-builds/dp-pages'
+ExecStart=/usr/bin/flock -n %h/.local/state/watson-builds/dp-pages.lock %h/.cs-builds/dp-pages/scripts/pages-autodeploy.sh

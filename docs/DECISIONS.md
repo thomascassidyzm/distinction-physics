@@ -37,3 +37,10 @@ One entry per decision an agent made on the Better × Simpler × Cheaper gate. T
 **Simpler:** one env switch in `astro.config.mjs`; same pages, same endpoint, same secrets.
 **Cheaper:** Pages static requests are free and unmetered; the guide runs on Workers' free tier at this traffic.
 **Not decided:** retiring the Vercel project, and moving the Upstash counter off Vercel's marketplace — both wait for the pilot to run clean.
+
+## 2026-12-01 — dp auto-deploys to Pages on every push to main; trailing-slash parity
+
+**Decision:** a watson-1 timer builds `origin/main` whenever it moves and uploads it to Pages; the build writes a flat `x.html` beside every `x/index.html` so `/treatise/module-0` and `/derivations` answer 200 instead of 308, matching Vercel.
+**Better:** no hand deploys; links without a trailing slash no longer bounce.
+**Simpler:** one script, one timer, no CI service; no `_redirects` rules to maintain.
+**Cheaper:** a git fetch every 2 minutes; a build only when main changes; duplicated HTML is a few hundred KB.

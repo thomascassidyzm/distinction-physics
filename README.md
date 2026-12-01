@@ -55,6 +55,12 @@ which swaps in `@astrojs/cloudflare`). Cloudflare never builds this repo. The Pa
 holds `ANTHROPIC_API_KEY` (the guide at `/api/guide`) and `KV_REST_API_URL` /
 `KV_REST_API_TOKEN` (the shared Upstash counter) as secrets.
 
+Every push to `main` deploys itself: `dp-pages-deploy.timer` on watson-1 (units in
+`ops/systemd/`) checks `origin/main` every 2 minutes and, when it has moved, runs
+`scripts/pages-autodeploy.sh` in its own clone at `~/.cs-builds/dp-pages`. Log:
+`journalctl --user -u dp-pages-deploy -n 50`. Each `x/index.html` also ships as `x.html`, so
+`/x` and `/x/` both answer 200, as they do on Vercel.
+
 The **Vercel project stays on as the fallback** and still builds `main` with `@astrojs/vercel`
 (the default target). DNS for tomcassidy.co is at Vercel; dp is a CNAME to
 `distinction-physics.pages.dev`. **Way back:** delete that one `dp` CNAME record in Vercel
