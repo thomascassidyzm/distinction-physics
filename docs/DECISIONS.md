@@ -29,3 +29,11 @@ One entry per decision an agent made on the Better × Simpler × Cheaper gate. T
 **Simpler:** two existing branches merged, one sentence amended; no new prose in Tom's rulings.
 **Cheaper:** the pointer in shared-root §7.1 is true without anyone editing it.
 **Not decided:** shared-root §7.2, time versus action in CE's keystone, stays open and Tom's. The CE-side edits named in C4 consequence 2 belong to the CE room and were not checked here.
+
+## 2026-12-01 — dp.tomcassidy.co moves to Cloudflare Pages; Vercel kept as fallback
+
+**Decision:** Vercel-exit pilot. The site builds on watson-1 for Cloudflare Pages and is direct-uploaded; dp's DNS (still at Vercel) is a CNAME to `distinction-physics.pages.dev`, switched only after all 20 pages and every `/_astro` asset matched the Vercel copy byte for byte (bar Vercel's `?dpl=` suffix and the build stamp) and the guide answered on both.
+**Better:** one host for static and edge pieces, the box we already build on, no per-build Vercel minutes.
+**Simpler:** one env switch in `astro.config.mjs`; same pages, same endpoint, same secrets.
+**Cheaper:** Pages static requests are free and unmetered; the guide runs on Workers' free tier at this traffic.
+**Not decided:** retiring the Vercel project, and moving the Upstash counter off Vercel's marketplace — both wait for the pilot to run clean.

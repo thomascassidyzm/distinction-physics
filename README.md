@@ -49,9 +49,16 @@ generated file directly.
 
 ## Deployment
 
-This site deploys to Vercel as a server-rendered Astro site (`@astrojs/vercel`). Set
-`ANTHROPIC_API_KEY` in the environment; it backs the guide endpoint at `/api/guide` and nothing
-else.
+dp.tomcassidy.co is served by **Cloudflare Pages** (project `distinction-physics`), built on
+watson-1 and direct-uploaded: `scripts/deploy-pages.sh` (sets `DEPLOY_TARGET=cloudflare`,
+which swaps in `@astrojs/cloudflare`). Cloudflare never builds this repo. The Pages project
+holds `ANTHROPIC_API_KEY` (the guide at `/api/guide`) and `KV_REST_API_URL` /
+`KV_REST_API_TOKEN` (the shared Upstash counter) as secrets.
+
+The **Vercel project stays on as the fallback** and still builds `main` with `@astrojs/vercel`
+(the default target). DNS for tomcassidy.co is at Vercel; dp is a CNAME to
+`distinction-physics.pages.dev`. **Way back:** delete that one `dp` CNAME record in Vercel
+DNS (tomcassidy.co, zenjin team) and the wildcard ALIAS sends dp to Vercel again.
 
 ## Structure
 
