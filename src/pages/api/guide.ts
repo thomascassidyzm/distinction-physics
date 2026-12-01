@@ -110,6 +110,9 @@ async function spendBudget(ip: string, budget: 'chat' | 'deep'): Promise<boolean
 }
 
 function getClientIp(request: Request): string {
+  // Cloudflare's edge sets cf-connecting-ip; Vercel's sets x-forwarded-for.
+  const cfIp = request.headers.get('cf-connecting-ip');
+  if (cfIp) return cfIp.trim();
   const forwardedFor = request.headers.get('x-forwarded-for');
   if (forwardedFor) {
     return forwardedFor.split(',')[0].trim();
@@ -161,7 +164,7 @@ function isSameOrigin(request: Request): boolean {
   }
 }
 
-export const POST: APIRoute = async ({ request }) => {
+export const POST: APIRoute = async ({ request, locals }) => {
   try {
     if (!isSameOrigin(request)) {
       return new Response(JSON.stringify({ error: 'Forbidden' }), {
@@ -239,7 +242,10 @@ export const POST: APIRoute = async ({ request }) => {
     // Which rung this turn earned. Decided here and nowhere else, from the
     // message and history the client already sends — never from a client-
     // supplied tier field, which does not exist.
-    const apiKey = import.meta.env.ANTHROPIC_API_KEY;
+    // On Cloudflare Pages the secret arrives on the runtime env, not at build time.
+    const apiKey =
+      (locals as { runtime?: { env?: Record<string, string | undefined> } }).runtime?.env?.ANTHROPIC_API_KEY ??
+      import.meta.env.ANTHROPIC_API_KEY;
     if (!apiKey) {
       return new Response(JSON.stringify({ error: 'API key not configured' }), {
         status: 500,

@@ -1,0 +1,11 @@
+// Cloudflare Pages project for dp.tomcassidy.co. Built on watson-1 with
+// DEPLOY_TARGET=cloudflare and direct-uploaded by scripts/deploy-pages.sh —
+// Cloudflare never builds this repo. Vercel stays the fallback build.
+// nodejs_compat (date >= 2025-04-01) fills process.env from the project's
+// secrets, which is where guide-store.ts reads the Upstash counter.
+{
+  "name": "distinction-physics",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2025-09-01",
+  "compatibility_flags": ["nodejs_compat"]
+}
