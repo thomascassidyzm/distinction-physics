@@ -63,11 +63,11 @@ And the Dynamism principle in its rigorous, owner-corrected form:
 
 Least action enters the framework where trajectories enter — Module 4, learning:
 
-> "The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist's quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**."
+> "The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist's quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**, and trajectories that extremize action are the ones physical systems actually follow. Here we show that language acquisition admits an analogous variational structure — an action functional that the two axioms motivate, though they do not by themselves fix its exact form — and that the design rules of High-Intensity Speaking Exercises (HISE) can be interpreted as choices that approximately minimize action along the path from zero competence to conversational production."
 > — `src/content/treatise/module-4-learning/section-4.2.ts:15`
 
 > "The action structure here is not decoration, and it is not literal thermodynamics: it is shared form (§4.2.1). In classical mechanics, action $S = \int L\,dt$ — the integral of an energy held at each instant — selects the trajectory a physical system actually follows … In learning, action $S = \int E\,dt$ is the resource cost of a learning trajectory — and here the important difference — *nothing automatically selects* the least-action trajectory. Nature selects via $\delta S = 0$ as a law of motion. In learning, the trajectory is *chosen* by the pedagogy designer, or emerges from the learner's own allocation of attention."
-> — `src/content/treatise/module-4-learning/section-4.2.ts:397`
+> — `src/content/treatise/module-4-learning/section-4.2.ts:391`
 
 The pre-treatise root of the same idea, in the public essays:
 
@@ -185,7 +185,7 @@ Consequences:
 - `docs/immune-responses/derivation-audit.md`: verdict of **zero** genuine derivations across the treatise as then written.
 - `docs/derivations/effective-discreteness.md` (July 2026, current): **one** flagship chain upgraded to [DERIVED], explicitly conditional on its assumption ledger.
 
-[ASSEMBLER: these aren't the same count under different granularity — battle-hardened-summary's "PROVEN" table overstates relative to the audit that followed it, and it still presents Module 4's variational structure as interpretation while section-4.2.ts:322 says the functional "is derived from the axioms … full stop." The July chain documents are the standard; the older summaries need re-baselining against them.]
+[ASSEMBLER: these aren't the same count under different granularity — battle-hardened-summary's "PROVEN" table overstates relative to the audit that followed it, and it still presents Module 4's variational structure as interpretation while section-4.2 used to say the functional "is derived from the axioms … full stop." (Softened on Tom's word, 2026-12-07: §4.2 now says the axioms motivate the action form but do not force it, [INTERPRETED].) The July chain documents are the standard; the older summaries need re-baselining against them.]
 
 ### C6. The name
 

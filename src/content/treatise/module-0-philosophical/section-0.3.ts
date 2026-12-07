@@ -43,7 +43,7 @@ export const section0_3: Section = {
       type: 'axiom',
       id: 'A2',
       name: 'Finite Energy Budgets',
-      statement: 'All OLUs have finite energy budgets. Every observer-like-us operates with limited energy resources. Whether a thermometer drawing milliwatts, a human brain using 20 watts, or a particle collider consuming megawatts, no OLU has access to infinite energy.',
+      statement: 'All OLUs have finite energy budgets. Every observer-like-us operates with limited energy resources: a limited amount it can hold in play at any moment, and so a limited total it can spend over any stretch of time. Whether a thermometer drawing milliwatts, a human brain running on about 20 watts, or a particle collider consuming megawatts, no OLU can draw energy without limit, and none has access to infinite energy.',
       grounding: 'This finitude is absolute and unavoidable—it follows from the finite nature of physical systems embedded in environments with finite free energy gradients.',
       physicalBasis: 'All physical systems are embedded in environments with finite available free energy. Even the entire observable universe contains finite energy.',
       implications: [

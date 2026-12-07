@@ -12,7 +12,7 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        'The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist\'s quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**, and trajectories that extremize action are the ones physical systems actually follow. Here we show that language acquisition admits an analogous variational structure — the action functional itself follows from the two axioms — and that the design rules of High-Intensity Speaking Exercises (HISE) can be interpreted as choices that approximately minimize action along the path from zero competence to conversational production.',
+        'The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist\'s quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**, and trajectories that extremize action are the ones physical systems actually follow. Here we show that language acquisition admits an analogous variational structure — an action functional that the two axioms motivate, though they do not by themselves fix its exact form — and that the design rules of High-Intensity Speaking Exercises (HISE) can be interpreted as choices that approximately minimize action along the path from zero competence to conversational production.',
       emphasis: 'key',
     },
     {
@@ -77,7 +77,7 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        '$S$ has the form effort × time. This is the **action** of the trajectory — the total resource cost of the specific path taken from $n_{\\text{zero}}$ to $n(T)$. Axiom 2 constrains feasibility: a trajectory is realizable only if $S \\leq B \\cdot T$. The structure $S = \\int E \\, dt$ has been inherited directly from the two axioms: what is held costs, and what can be held is bounded. Nothing has been imported from physics that was not already present in the Landauer grounding of Axiom 1.',
+        '$S$ has the form effort × time. This is the **action** of the trajectory — the total resource cost of the specific path taken from $n_{\\text{zero}}$ to $n(T)$. Axiom 2 constrains feasibility: a trajectory is realizable only if $S \\leq B \\cdot T$. The structure $S = \\int E \\, dt$ is motivated by the two axioms: what is held costs, and what can be held is bounded. They point to this shape; they do not force it. Nothing has been imported from physics that was not already present in the Landauer grounding of Axiom 1.',
       emphasis: 'key',
     },
     {
@@ -90,12 +90,6 @@ export const section4_2: Section = {
       type: 'paragraph',
       content:
         'An earlier version of this section wrote $E$ as a cost rate and $B$ as a power, then called the integral of $E$ an action. That contradicted itself: integrating a power gives an energy, not an action. The repair is to say what $E$ is. It is not how fast effort is being burned; it is how much effort is in play at an instant. That matches the physics it borrows its shape from: the Lagrangian $L$ is an energy at an instant, not a power, and $\\int L \\, dt$ is action. Read the same way, $S = \\int E \\, dt$ really is effort × time.',
-    },
-    {
-      type: 'quote',
-      content:
-        'For some reason I am drawn to least action. Because I think that energy x time IS a real thing for learners. energy is a thing - how much energy you put into something, and time is clearly a thing. energy in learning includes the effort, the intensity, the technique. Energy in the physics sense doesn\'t quite map ok to energy in the learning sense.',
-      attribution: 'Tom Cassidy, 2026-12-07',
     },
     {
       type: 'paragraph',
@@ -319,7 +313,7 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        'The variational structure itself is derived from the axioms and cannot be falsified independently of them: if Axiom 1 holds and Axiom 2 holds, then $S = \\int E \\, dt$ is the natural cost functional of the trajectory, full stop. What is falsifiable is the identification of HISE with an approximate least-action trajectory. Three specific conditions would require revising this identification:',
+        'The variational structure is motivated by the axioms rather than derived from them: if Axiom 1 holds and Axiom 2 holds, then $S = \\int E \\, dt$ is the most natural cost functional of the trajectory, but the axioms do not by themselves fix the form of $E$ or rule out other functionals. Because learning-effort is an analogue of energy rather than joules, the action form is a modelling choice the axioms recommend, not one they compel. What is falsifiable is the identification of HISE with an approximate least-action trajectory. Three specific conditions would require revising this identification:',
     },
     {
       type: 'list',
@@ -414,10 +408,10 @@ export const section4_2: Section = {
     'Least time is least action at constant effort: with effort roughly constant, minimising $S$ is minimising $T$ — why the ruled name Least-Time Learning (§4.13) stands while §4.2 keeps the action form',
     'The least-action acquisition trajectory minimizes $S$ subject to reaching $n^*$ within time $T$',
     'Three characteristic sources of excess action: off-trajectory maintenance, premature distinction-load, high-action automatization paths',
-    'Each HISE design rule can be read as a local reduction of the cost integrand [INTERPRETED] — the rules came first and are interpreted after the fact, not derived from the axioms; only the action functional itself is [DERIVED]',
+    'Each HISE design rule can be read as a local reduction of the cost integrand [INTERPRETED] — the rules came first and are interpreted after the fact, not derived from the axioms; the action functional itself is motivated by the axioms [INTERPRETED], not derived from them',
     'The 10-day Japanese and Irish sprints are short-timescale probes where trajectory choice dominates over total effort',
     'Predicted features of sprint output: generative-overlap errors, flexible M-LEGO use, disfluency at selection points, production/metalinguistic-knowledge gap',
-    'The variational structure is derived from the axioms, not imported from physics — the convergence with classical mechanics is structural, not metaphorical',
+    'The variational structure is motivated by the axioms, not imported from physics — the convergence with classical mechanics is structural, not metaphorical',
     'Falsification conditions: lower-$S$ alternative methodology, paradigm-gap error patterns, or high-metalinguistic-knowledge/low-production profiles',
     'Sprint findings (May 2026 audit, $n=2$): all four §4.2.4 predictions positively visible across both sprints; both transcript-assessable §4.2.5 falsifiers absent; cross-typology convergence on the same production signature; status remains [INTERPRETED] per §4.10 calibration',
   ],

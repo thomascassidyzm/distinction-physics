@@ -42,7 +42,7 @@ export const module4: Module = {
   keyInsights: [
     'THE KEY CONTRIBUTION: Learning is the framework\'s most developed application domain',
     'The framework originated from observing same/different lensing in learning—this IS the core insight',
-    'The two axioms combine to give any learning trajectory a natural action functional $S = \\int E \\, dt$ [DERIVED]',
+    'The two axioms combine to give any learning trajectory a natural action functional $S = \\int E \\, dt$ — motivated by the axioms, not derived [INTERPRETED]',
     'HISE (High-Intensity Speaking Exercises) approximates the least-action trajectory to conversational production [INTERPRETED]',
     'Learning is ANTI-ENTROPIC: creating and maintaining stable distinction patterns against decay [INTERPRETED]',
     'Expertise = efficiently maintained distinctions at fine grain; Forgetting = distinction pattern decay (entropy)',
