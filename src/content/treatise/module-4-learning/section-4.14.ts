@@ -78,6 +78,11 @@ export const section4_14: Section = {
         'What is genuinely new is who makes the step. The learner **predicts** before the reveal, and **supplies the one new distinction themselves** rather than being told it. The inference gap is the ordering law\'s one new distinction, made by the learner. Calibrated at one link, it is consistent with Zenjin\'s practice of one ask per card. Wider than one link, it falls into the fourth quadrant below — potential overload.',
     },
     {
+      type: 'paragraph',
+      content:
+        'This names a practice that already exists. Zenjin is built on zero explanation and inference-based learning: every card asks before anything is shown, and the only reveal is the right answer marked, never a word of explanation. A node met cold at its lowest rung, answered from an absurd example, is an inference event in exactly this sense. SSi has done the same for spoken language since 2009. The section states the principle; the engines came first. One addition follows from it for played (animated) cards: pause the scene before the outcome, ask what happens next, and play the ending as the resolve. That is still one ask, so still one new distinction. A separate predict card followed by an explain card is ruled out: it is two asks, and the second becomes telling.',
+    },
+    {
       type: 'table',
       id: 'tbl-novelty-quadrants',
       caption: 'Where the novelty sits',
@@ -226,11 +231,11 @@ export const section4_14: Section = {
       items: [
         {
           content:
-            '**H1 — Resolution dependency.** At equal surprise, outcomes the learner resolves independently produce more durable conceptual learning than outcomes that need an external explanation. *Needs a predict-first card variant to test.*',
+            '**H1 — Resolution dependency.** At equal surprise, outcomes the learner resolves independently produce more durable conceptual learning than outcomes that need an external explanation. *Not testable as a within-system comparison: the told arm is the condition the theory predicts is worse, and the deployed systems do not give learners something suspected to be worse in order to test the method. The admissible test compares learners who met the idea by inference with learners taught it conventionally first — a cohort not yet available.*',
         },
         {
           content:
-            '**H2 — Novelty concentration.** Novel relationships between familiar components produce more efficient learning than the same relationships presented alongside unfamiliar components. *Testable in Zenjin with existing telemetry.*',
+            '**H2 — Novelty concentration.** Novel relationships between familiar components produce more efficient learning than the same relationships presented alongside unfamiliar components. *Not yet readable from Zenjin\'s record: the dealer follows the §4.13 ordering law and only deals a new relationship once its parts are held, so the comparison cell (new relationship, new parts) is nearly empty by construction. A natural contrast will come from decay — a part held once and lost by the time the relationship above it is dealt — once learners have weeks of play behind them.*',
         },
         {
           content:
@@ -238,7 +243,7 @@ export const section4_14: Section = {
         },
         {
           content:
-            '**H4 — Distinction compression.** A successful inference improves performance on related, previously unseen problems without separate instruction for each. *Testable in Zenjin with existing telemetry.*',
+            '**H4 — Distinction compression.** A successful inference improves performance on related, previously unseen problems without separate instruction for each. *Readable now in a small form from Zenjin\'s record: how often the first card on a composed node whose parts the learner already holds is right first time, and how fast. Counts are small; it gives a direction, not a proof.*',
         },
         {
           content:
@@ -326,7 +331,7 @@ export const section4_14: Section = {
     'Practice / acquisition / inference / overload: novelty in the relationship, not the components; wider than one link is overload',
     'Resolution that generalises is knowledge compression — §4.4 chunking, §4.12 notation, "a concept is a compression"',
     'η = E[G]/E[C] is an empirical heuristic serving Least-Time Learning; G is the hard term, and greedy best-ratio steps are not the least-time trajectory',
-    'H1–H5 are testable; H2 and H4 with existing Zenjin telemetry, H1 with a predict-first card variant, H5 the weakest',
+    'H1–H5 are testable in principle: H4 now, in small form, from Zenjin\'s record; H2 once decay supplies the contrast; H1 only against a conventionally taught cohort, never by giving learners the worse condition; H5 the weakest',
     'Ancestry: predict–observe–explain, conceptual change, productive failure, desirable difficulties, generation and hypercorrection, Kirschner–Sweller–Clark; the aha-as-compression speculation is Schmidhuber\'s neighbour',
   ],
 };
