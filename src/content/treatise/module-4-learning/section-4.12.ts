@@ -31,7 +31,7 @@ export const section4_12: Section = {
     {
       type: 'paragraph',
       content:
-        'The two axioms of Module 0 — distinctions cost energy, observers operate under finite budgets — are the full input to Module 4\'s theoretical content. No additional assumptions are required. Axiom 1 gives the cost rate $E[n, \\dot{n}]$; Axiom 2 bounds the feasible region of trajectories; the action functional and its least-action trajectory follow as direct consequences. The transcendental grounding of distinction-making in Module 0 extends to the learning domain: the same operation that underlies thought underlies acquisition.',
+        'The two axioms of Module 0 — distinctions cost energy, observers operate under finite budgets — are the full input to Module 4\'s theoretical content. No additional assumptions are required. Axiom 1 gives the effort in play $E[n, \\dot{n}]$; Axiom 2 bounds the feasible region of trajectories; the action functional and its least-action trajectory follow as direct consequences. The transcendental grounding of distinction-making in Module 0 extends to the learning domain: the same operation that underlies thought underlies acquisition.',
     },
     {
       type: 'heading',
@@ -137,7 +137,7 @@ export const section4_12: Section = {
       type: 'note',
       variant: 'editorial',
       content:
-        '§4.13 follows this conclusion as a ruled coda: the canonical statement of **Least-Time Learning** in detail, ratified by Tom Cassidy on 2026-08-24, together with the trinity it stands on. Its front page is `docs/canonical/least-time-learning.md`, the single node Configuration Economics, Zenjin and SSi reference rather than restate.',
+        '§4.13 follows this conclusion as a ruled coda: the canonical statement of **Least-Time Learning** in detail, ratified by Tom Cassidy on 2026-08-24, together with the trinity it stands on. Its front page is `docs/canonical/least-time-learning.md`, the single node Configuration Economics, Zenjin and SSi reference rather than restate. §4.14 then proposes **Inference Learning**, status open: a local mechanism by which the learner supplies the ordering law\'s one new distinction themselves.',
     },
   ],
   keyPoints: [

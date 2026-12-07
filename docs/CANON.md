@@ -63,11 +63,11 @@ And the Dynamism principle in its rigorous, owner-corrected form:
 
 Least action enters the framework where trajectories enter — Module 4, learning:
 
-> "The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has units of energy × time. In classical mechanics this quantity is called **action**."
+> "The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist's quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**."
 > — `src/content/treatise/module-4-learning/section-4.2.ts:15`
 
-> "The action structure here is not metaphor. In classical mechanics, action $S = \int L\,dt$ selects the trajectory a physical system actually follows … In learning, action $S = \int E\,dt$ is the resource cost of a learning trajectory — and here the important difference — *nothing automatically selects* the least-action trajectory. Nature selects via $\delta S = 0$ as a law of motion. In learning, the trajectory is *chosen* by the pedagogy designer, or emerges from the learner's own allocation of attention."
-> — `src/content/treatise/module-4-learning/section-4.2.ts:369`
+> "The action structure here is not decoration, and it is not literal thermodynamics: it is shared form (§4.2.1). In classical mechanics, action $S = \int L\,dt$ — the integral of an energy held at each instant — selects the trajectory a physical system actually follows … In learning, action $S = \int E\,dt$ is the resource cost of a learning trajectory — and here the important difference — *nothing automatically selects* the least-action trajectory. Nature selects via $\delta S = 0$ as a law of motion. In learning, the trajectory is *chosen* by the pedagogy designer, or emerges from the learner's own allocation of attention."
+> — `src/content/treatise/module-4-learning/section-4.2.ts:397`
 
 The pre-treatise root of the same idea, in the public essays:
 
@@ -185,7 +185,7 @@ Consequences:
 - `docs/immune-responses/derivation-audit.md`: verdict of **zero** genuine derivations across the treatise as then written.
 - `docs/derivations/effective-discreteness.md` (July 2026, current): **one** flagship chain upgraded to [DERIVED], explicitly conditional on its assumption ledger.
 
-[ASSEMBLER: these aren't the same count under different granularity — battle-hardened-summary's "PROVEN" table overstates relative to the audit that followed it, and it still presents Module 4's variational structure as interpretation while section-4.2.ts:294 says the functional "is derived from the axioms … full stop." The July chain documents are the standard; the older summaries need re-baselining against them.]
+[ASSEMBLER: these aren't the same count under different granularity — battle-hardened-summary's "PROVEN" table overstates relative to the audit that followed it, and it still presents Module 4's variational structure as interpretation while section-4.2.ts:322 says the functional "is derived from the axioms … full stop." The July chain documents are the standard; the older summaries need re-baselining against them.]
 
 ### C6. The name
 
@@ -238,7 +238,8 @@ That is Module 4's §4.2 passage restated almost line-for-line — verified: the
 - `src/content/treatise/meta.ts` — V8 abstract: full thesis + directional discipline (products came first).
 - `src/content/treatise/module-0-philosophical/section-0.0.ts` — current canonical kernel statement, expressibility-scoped.
 - `src/content/treatise/module-1-formalization/section-1.3.ts` — Landauer explicitly imported; `section-1.11.ts` — "three things we genuinely derive."
-- `src/content/treatise/module-4-learning/section-4.2.ts` — the action functional S = ∫E dt, least-action acquisition trajectory, HISE as approximate minimiser.
+- `src/content/treatise/module-4-learning/section-4.2.ts` — the action functional S = ∫E dt (E the effort in play, a level not a rate; least time is least action at constant effort), least-action acquisition trajectory, HISE as approximate minimiser.
+- `src/content/treatise/module-4-learning/section-4.14.ts` — **Inference Learning**, status open (proposed 2026-12-07, not ruled): the learner predicts, is surprised, and supplies §4.13's one new distinction themselves.
 - `docs/canonical/least-time-learning.md` — **Least-Time Learning, the canonical statement** (ruled by Tom 2026-08-24: name ratified, trinity on the front page, publish now). The single node CE, Zenjin and SSi reference rather than restate; its detail is `src/content/treatise/module-4-learning/section-4.13.ts`.
 - `docs/canonical/scaling-is-the-primitive.md` — **Scaling is the primitive, position is an agreement** (ruled by Tom 2026-08-29: comparison is a concept, the numeral and the number line are facts; addition is a scaling by one-plus-a-ratio; wide rungs carry no numerals). The single node the maths re-level and the Zenjin graph work reference rather than restate; the eleven-relation unification is stated there and marked NOT YET CASHED, pending job #203.
 - `docs/derivations/effective-discreteness.md` — flagship chain, tightened (July 2026); `dynamism-maintenance-decay.md`, `resolution-allocation-tradeoff.md`, `PREP-learning-as-optimization.md` — chains 2–4.

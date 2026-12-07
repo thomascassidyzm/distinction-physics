@@ -14,6 +14,7 @@ import { section4_10 } from './section-4.10';
 import { section4_11 } from './section-4.11';
 import { section4_12 } from './section-4.12';
 import { section4_13 } from './section-4.13';
+import { section4_14 } from './section-4.14';
 
 export const module4: Module = {
   number: 4,
@@ -36,6 +37,7 @@ export const module4: Module = {
     section4_11,
     section4_12,
     section4_13,
+    section4_14,
   ],
   keyInsights: [
     'THE KEY CONTRIBUTION: Learning is the framework\'s most developed application domain',
@@ -49,6 +51,7 @@ export const module4: Module = {
     'The spacing effect emerges from thermodynamics of boundary reconstruction [INTERPRETED]',
     'Deployed pedagogy as explanandum: SSi outcomes are the data the framework attempts to explain — design rules came first, theoretical articulation followed (see §4.0, §4.10)',
     'Least-Time Learning is the ruled canonical statement of the module\'s principle (Tom Cassidy, 2026-08-24); its detail is §4.13 and its front page is docs/canonical/least-time-learning.md',
+    'Inference Learning [OPEN] (§4.14): the learner predicts, is surprised, and supplies the ordering law\'s one new distinction themselves — a refinement of §4.13 seen from the learner\'s side, not a third layer above it',
   ],
   connectionsToNext: [
     'Module 5 interprets quantum mechanics through the same thermodynamic constraints',

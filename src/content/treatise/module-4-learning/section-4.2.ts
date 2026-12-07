@@ -12,7 +12,7 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        'The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has units of energy × time. In classical mechanics this quantity is called **action**, and trajectories that extremize action are the ones physical systems actually follow. Here we show that language acquisition admits an analogous variational structure — the action functional itself follows from the two axioms — and that the design rules of High-Intensity Speaking Exercises (HISE) can be interpreted as choices that approximately minimize action along the path from zero competence to conversational production.',
+        'The two axioms established in Module 0 — that distinctions cost energy, and that observers-like-us operate on finite energy budgets — combine to give any learning trajectory a natural cost functional. That functional has the form energy × time — with *energy* read as learning-effort, an analogue of the physicist\'s quantity rather than joules (§4.2.1). In classical mechanics this quantity is called **action**, and trajectories that extremize action are the ones physical systems actually follow. Here we show that language acquisition admits an analogous variational structure — the action functional itself follows from the two axioms — and that the design rules of High-Intensity Speaking Exercises (HISE) can be interpreted as choices that approximately minimize action along the path from zero competence to conversational production.',
       emphasis: 'key',
     },
     {
@@ -43,29 +43,29 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        'From Axiom 1, every distinction currently held and every distinction currently being modified incurs an instantaneous energy cost. Write this as a cost rate $E[n(t), \\dot{n}(t)]$ with two components:',
+        'From Axiom 1, every distinction currently held and every distinction currently being modified draws on the learner\'s effort. Write the **effort in play** at time $t$ as $E[n(t), \\dot{n}(t)]$. It is not a rate of spending; it is a level — what the learner is holding and working on right now, the maintained network plus the change under way, much as an energy is held in a configuration. It has two components:',
     },
     {
       type: 'math',
       latex: 'E[n, \\dot{n}] = E_{\\text{maint}}(n) + E_{\\text{work}}(\\dot{n})',
       display: 'block',
-      label: 'eq:cost-rate',
-      description: 'Instantaneous energy cost of holding and modifying a distinction network',
+      label: 'eq:effort-in-play',
+      description: 'The effort in play at an instant: holding the network plus modifying it',
     },
     {
       type: 'paragraph',
       content:
-        '$E_{\\text{maint}}(n)$ is the cost of holding the current network in place against decay — roughly proportional to the number of distinctions being actively maintained, weighted by their individual maintenance costs. $E_{\\text{work}}(\\dot{n})$ is the cost of modifying the network: adding distinctions, strengthening existing ones, migrating distinctions between circuit types. Both components are non-negative under Axiom 1.',
+        '$E_{\\text{maint}}(n)$ is the effort of holding the current network in place against decay — roughly proportional to the number of distinctions being actively maintained, weighted by their individual maintenance costs. $E_{\\text{work}}(\\dot{n})$ is the effort of modifying the network: adding distinctions, strengthening existing ones, migrating distinctions between circuit types. Both components are non-negative under Axiom 1.',
     },
     {
       type: 'paragraph',
       content:
-        'From Axiom 2, the learner cannot sustain arbitrarily high $E[n, \\dot{n}]$ for arbitrarily long. Let $B$ denote the learner\'s sustainable energy-budget rate (dimensions of power). Over duration $T$, total available resource is bounded by $B \\cdot T$.',
+        'From Axiom 2, the learner cannot hold arbitrarily much in play, nor hold it for arbitrarily long. Let $B$ denote the most effort the learner can sustain in play — a ceiling on the level, so $E[n(t), \\dot{n}(t)] \\leq B$ at every $t$. Over duration $T$, the total a learner can spend is then bounded by $B \\cdot T$, which has the same effort × time form as the functional below.',
     },
     {
       type: 'paragraph',
       content:
-        'The natural resource functional for a learning trajectory is then the integrated cost rate along the path:',
+        'The natural resource functional for a learning trajectory is then the effort in play, integrated along the path:',
     },
     {
       type: 'math',
@@ -77,7 +77,35 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        '$S$ has units of energy × time. This is the **action** of the trajectory — the total resource cost of the specific path taken from $n_{\\text{zero}}$ to $n(T)$. Axiom 2 constrains feasibility: a trajectory is realizable only if $S \\leq B \\cdot T$. The structure $S = \\int E \\, dt$ has been inherited directly from the two axioms. Nothing has been imported from physics that was not already present in the Landauer grounding of Axiom 1.',
+        '$S$ has the form effort × time. This is the **action** of the trajectory — the total resource cost of the specific path taken from $n_{\\text{zero}}$ to $n(T)$. Axiom 2 constrains feasibility: a trajectory is realizable only if $S \\leq B \\cdot T$. The structure $S = \\int E \\, dt$ has been inherited directly from the two axioms: what is held costs, and what can be held is bounded. Nothing has been imported from physics that was not already present in the Landauer grounding of Axiom 1.',
+      emphasis: 'key',
+    },
+    {
+      type: 'heading',
+      level: 3,
+      content: 'Why the effort in play is a level, not a rate',
+      id: 'effort-is-a-level',
+    },
+    {
+      type: 'paragraph',
+      content:
+        'An earlier version of this section wrote $E$ as a cost rate and $B$ as a power, then called the integral of $E$ an action. That contradicted itself: integrating a power gives an energy, not an action. The repair is to say what $E$ is. It is not how fast effort is being burned; it is how much effort is in play at an instant. That matches the physics it borrows its shape from: the Lagrangian $L$ is an energy at an instant, not a power, and $\\int L \\, dt$ is action. Read the same way, $S = \\int E \\, dt$ really is effort × time.',
+    },
+    {
+      type: 'quote',
+      content:
+        'For some reason I am drawn to least action. Because I think that energy x time IS a real thing for learners. energy is a thing - how much energy you put into something, and time is clearly a thing. energy in learning includes the effort, the intensity, the technique. Energy in the physics sense doesn\'t quite map ok to energy in the learning sense.',
+      attribution: 'Tom Cassidy, 2026-12-07',
+    },
+    {
+      type: 'paragraph',
+      content:
+        'Learning-effort is an analogue of physical energy, not a quantity in joules. The brain\'s metabolic rate changes by only a few per cent between demanding thought and rest, so the claim cannot be literal thermodynamics. What carries over is the **form** of the functional: a level held at each instant, integrated over the time it is held. Least action here is a structural claim — about the shape of the cost a learner pays, not about the calories it burns.',
+    },
+    {
+      type: 'paragraph',
+      content:
+        '**Least time is least action at constant effort.** When the effort in play is roughly constant at $\\bar{E}$, $S = \\bar{E} \\, T$, and minimising $S$ is minimising $T$. That is why the ruled name of the module\'s principle, Least-Time Learning (§4.13; Tom Cassidy, 2026-08-24), stands while this section keeps the action form: the action is the general statement, and least time is its constant-effort case — the one a learner lives in, and the one that costs a reader nothing to parse. Where effort varies, the two part company, and the action form is the one that prices intensity. Optics makes the same move: Fermat\'s principle of least time is the ray-optics case of a least-action principle.',
       emphasis: 'key',
     },
 
@@ -366,7 +394,7 @@ export const section4_2: Section = {
     {
       type: 'paragraph',
       content:
-        'The action structure here is not metaphor. In classical mechanics, action $S = \\int L \\, dt$ selects the trajectory a physical system actually follows, by Hamilton\'s variational principle $\\delta S = 0$. In language acquisition, action $S = \\int E \\, dt$ is the resource cost of a learning trajectory — and here the important difference — *nothing automatically selects* the least-action trajectory. Nature selects via $\\delta S = 0$ as a law of motion. In learning, the trajectory is *chosen* by the pedagogy designer, or emerges from the learner\'s own allocation of attention. Good pedagogies approximate the least-action trajectory either through theoretical insight or through long empirical selection pressure on what methods survive across generations of learners.',
+        'The action structure here is not decoration, and it is not literal thermodynamics: it is shared form (§4.2.1). In classical mechanics, action $S = \\int L \\, dt$ — the integral of an energy held at each instant — selects the trajectory a physical system actually follows, by Hamilton\'s variational principle $\\delta S = 0$. In language acquisition, action $S = \\int E \\, dt$ is the resource cost of a learning trajectory — and here the important difference — *nothing automatically selects* the least-action trajectory. Nature selects via $\\delta S = 0$ as a law of motion. In learning, the trajectory is *chosen* by the pedagogy designer, or emerges from the learner\'s own allocation of attention. Good pedagogies approximate the least-action trajectory either through theoretical insight or through long empirical selection pressure on what methods survive across generations of learners.',
     },
     {
       type: 'paragraph',
@@ -381,7 +409,9 @@ export const section4_2: Section = {
     },
   ],
   keyPoints: [
-    'Axioms 1 and 2 combine to give any learning trajectory a natural action functional $S = \\int E[n, \\dot{n}] \\, dt$ with units of energy × time',
+    'Axioms 1 and 2 combine to give any learning trajectory a natural action functional $S = \\int E[n, \\dot{n}] \\, dt$ of the form effort × time',
+    '$E$ is the effort in play at an instant — a level, not a rate — and $B$ is the ceiling on it; learning-effort is an analogue of physical energy, not joules, so least action here is a structural claim',
+    'Least time is least action at constant effort: with effort roughly constant, minimising $S$ is minimising $T$ — why the ruled name Least-Time Learning (§4.13) stands while §4.2 keeps the action form',
     'The least-action acquisition trajectory minimizes $S$ subject to reaching $n^*$ within time $T$',
     'Three characteristic sources of excess action: off-trajectory maintenance, premature distinction-load, high-action automatization paths',
     'Each HISE design rule can be read as a local reduction of the cost integrand [INTERPRETED] — the rules came first and are interpreted after the fact, not derived from the axioms; only the action functional itself is [DERIVED]',

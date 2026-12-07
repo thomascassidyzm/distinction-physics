@@ -132,7 +132,7 @@ export const section4_13: Section = {
         },
         {
           content:
-            '**The idle charge.** Holding an unused distinction costs a maintenance rate integrated over the interval until it does work. This term is literally effort × time — and it is why the doing-work rule is a *derivation*, not an axiom: "doing work at the moment charged" is simply the condition that drives the idle interval to zero.',
+            '**The idle charge.** Holding an unused distinction costs a standing maintenance effort, held in play and integrated over the interval until it does work. This term is literally effort × time — and it is why the doing-work rule is a *derivation*, not an axiom: "doing work at the moment charged" is simply the condition that drives the idle interval to zero.',
         },
         {
           content:
@@ -159,6 +159,11 @@ export const section4_13: Section = {
       type: 'paragraph',
       content:
         'The correct physics ancestor is Fermat\'s principle: light takes the path of least time through a medium of varying refractive index. The subject is the medium; distinction density is the refractive index; the learner is the ray; a well-built curriculum is the geodesic. "The geodesic to the most intangible domain" — said of the electricity path before this statement existed — was the theory speaking early.',
+    },
+    {
+      type: 'paragraph',
+      content:
+        'Fermat is not a rival to the action form of §4.2. Fermat\'s principle is itself the ray-optics case of a least-action principle, and least time is least action at constant effort (§4.2.1). Choosing Fermat is choosing the case the learner lives in, not discarding the general one.',
     },
 
     // =========================================================================

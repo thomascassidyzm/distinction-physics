@@ -18,7 +18,7 @@ export const section4_0: Section = {
     {
       type: 'paragraph',
       content:
-        'The module\'s structure reflects this. §4.1 introduces learning as distinction refinement. §4.2 develops the variational spine. §4.3 returns to the cognitive primitive — the same/different judgement — on which the variational structure runs. §4.4–4.9 interpret individual phenomena through the distinction vocabulary that the variational structure makes specific. §4.10 addresses empirical consistency; §4.11 addresses educational practice; §4.12 closes with cross-module connections.',
+        'The module\'s structure reflects this. §4.1 introduces learning as distinction refinement. §4.2 develops the variational spine. §4.3 returns to the cognitive primitive — the same/different judgement — on which the variational structure runs. §4.4–4.9 interpret individual phenomena through the distinction vocabulary that the variational structure makes specific. §4.10 addresses empirical consistency; §4.11 addresses educational practice; §4.12 closes with cross-module connections. §4.13 states Least-Time Learning in detail, and §4.14 proposes Inference Learning as its local mechanism.',
     },
 
     // =========================================================================
@@ -201,6 +201,8 @@ export const section4_0: Section = {
         '**4.10** — Empirical consistency with cognitive psychology and neuroscience',
         '**4.11** — Educational implications: pedagogical design aligned with the variational structure',
         '**4.12** — Module conclusion and cross-module connections',
+        '**4.13** — Least-Time Learning: the ruled canonical statement in detail',
+        '**4.14** — Inference Learning [OPEN]: the learner predicts, is surprised, and supplies the one new distinction themselves',
       ],
     },
     {
